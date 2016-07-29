@@ -1,7 +1,7 @@
 ## New
 This program solves a linear system of equations using the Gauss-Seidel iterative method.
 
-You require 3 input files. "array.dat", "c.dat", and "guess.dat". They can be named whatever you like but their purpose is stated below.
+You **require** 3 input files. "array.dat", "c.dat", and "guess.dat". They can be named whatever you like but their purpose is stated below.
 
 "array.dat" is the A matrix of Ax=b
 
@@ -27,10 +27,10 @@ Precision: 1.0x10^-7 for the error in the iterations
 ## OLD
 The difference between the new program and the old program:
 
-You require 3 input files. "array.dat", "c.dat", and "guess.dat". The files must be named those.
+You **require** 3 input files. "array.dat", "c.dat", and "guess.dat". The files must be named those.
 Input the size of the matrix when prompted at the start of the program however you 
-must adjust the "i" to the size of the matrix only in the main program
-Must adjust the formatting the subroutine "printmatrixbig" and "printmatrixU"
+**must** adjust the "i" to the size of the matrix only in the main program and you
+**must** adjust the formatting the subroutine "printmatrixbig" and "printmatrixU"
 
 Settings:
 Precision: 1.0x10^-7 for the error in the iterations
