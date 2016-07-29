@@ -1,7 +1,3 @@
-Program: Linear system of equations solver: Gauss-Seidel
-Author: Jonathan Kung
-May 3 2016
-Version 1.1
 This program solves a linear system of equations using the Gauss-Seidel iterative method
 You require 3 input files. "array.dat", "c.dat", and "guess.dat"
 "array.dat" is the A matrix of Ax=b
