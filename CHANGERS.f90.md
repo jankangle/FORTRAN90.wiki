@@ -23,4 +23,5 @@ Demon2k
 Currently the atom supported are: Hydrogen (H), Carbon (C), Oxygen (O), Cerium (Ce)
 
 Run the program with the initial basis set as the argument
+
 Ex: ./Changers.x Initialbasis
