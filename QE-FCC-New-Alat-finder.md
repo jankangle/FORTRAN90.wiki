@@ -9,4 +9,5 @@ This number is used to define celldm(1) = new_alat
 This program finds the alat and the new cell parameters in the output file and calculates the new alat
 
 Run this program with the argument with the output file.
+
 Ex: ./Alatfinder.x opt.out
