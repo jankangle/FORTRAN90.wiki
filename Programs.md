@@ -143,7 +143,8 @@ An easy way to create a simple deMon2k input.
 
 ### Required Information
 * Run this program with the argument with the output file. `Ex: ./demoninputgen.x opt.inp`
-Settings you need to know:
+
+_**Settings you need to know:**_
 * `AUXIS` or `BASIS`
 * [Exchange-Correlation Functional](http://www.demon-software.com/public_html/support/htmlug/ug-node41.html)
 * [Basis Set](http://www.demon-software.com/public_html/support/htmlug/ug-node45.html)
