@@ -127,9 +127,11 @@ This program searches the demon2k output file. It will check if the geometry has
 
 ### Required Information
 * Run this program with the argument with the output file. 'Ex: ./demonFinalGeomFind.x opt.out'
+
 ### Additional Information
 * The program will tell you if the geometry has converged or not.
 * Output file readable by Molden, Avogadro, and Jmol
+
 ### Compiling Information
 Compile Normally
 ***
