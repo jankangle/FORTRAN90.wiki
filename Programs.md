@@ -109,7 +109,7 @@ Compile Normally
 ### Purpose
 This program is used to find a new alat for Quantum Espresso calculations.This only works for units cells that have FCC geometry.
 ### Required Information
-* Run this program with the argument with the output file. 'Ex: ./Alatfinder.x opt.out'
+* Run this program with the argument with the output file. `Ex: ./Alatfinder.x opt.out`
 
 ### Additional Information
 * This is used when the calculation is set to `'vc-relax' (variable-cell)`
@@ -126,7 +126,7 @@ Compile Normally
 This program searches the demon2k output file. It will check if the geometry has converged, and if it has, take the coordinates and writes it in an output file readable by molecule visualization tools.
 
 ### Required Information
-* Run this program with the argument with the output file. 'Ex: ./demonFinalGeomFind.x opt.out'
+* Run this program with the argument with the output file. `Ex: ./demonFinalGeomFind.x opt.out`
 
 ### Additional Information
 * The program will tell you if the geometry has converged or not.
@@ -139,8 +139,23 @@ Compile Normally
 ## deMon2kINPUTgenerator (P7)
 
 ### Purpose
+An easy way to create a simple deMon2k input.
 
 ### Required Information
+* Run this program with the argument with the output file. `Ex: ./demoninputgen.x opt.inp`
+Settings you need to know:
+* `AUXIS` or `BASIS`
+* [Exchange-Correlation Functional](http://www.demon-software.com/public_html/support/htmlug/ug-node41.html)
+* [Basis Set](http://www.demon-software.com/public_html/support/htmlug/ug-node45.html)
+* [ECP](http://www.demon-software.com/public_html/support/htmlug/ug-node47.html)
+* [Auxiliary Function Set](http://www.demon-software.com/public_html/support/htmlug/ug-node46.html)
+* [SCFTYP](http://www.demon-software.com/public_html/support/htmlug/ug-node58.html)
+* [Shift](http://www.demon-software.com/public_html/support/htmlug/ug-node64.html)
+* [Grid](http://www.demon-software.com/public_html/support/htmlug/ug-node42.html)
+* [Guess](http://www.demon-software.com/public_html/support/htmlug/ug-node62.html)
+* [DIIS](http://www.demon-software.com/public_html/support/htmlug/ug-node65.html)
+* [Optimization](http://www.demon-software.com/public_html/support/htmlug/ug-node67.html)
+* [Geometry](http://www.demon-software.com/public_html/support/htmlug/ug-node35.html)
 
 ### Additional Information
 
