@@ -1,10 +1,10 @@
 # Programs
 This is where you will find the necessary information on the following programs Search the program code (ie P1) to skip to that section or click the link.
 
-1. Gauss-Siedel (P1)[Gauss-Siedel (P1)](https://github.com/jankangle/FORTRAN90/wiki/Programs#gauss-siedel-p1)
-2. CHANGERS (P2)
-3. NewAlatFinderHEX (P3)
-4. Inverse (P4)
+1. [Gauss-Siedel (P1)](https://github.com/jankangle/FORTRAN90/wiki/Programs#gauss-siedel-p1)
+2. [CHANGERS (P2)](https://github.com/jankangle/FORTRAN90/wiki/Programs#changers-p2)
+3. [NewAlatFinderHEX (P3)](https://github.com/jankangle/FORTRAN90/wiki/Programs#newalatfinderhex-p3)
+4. [Inverse (P4)](https://github.com/jankangle/FORTRAN90/wiki/Programs#inverse-p4)
 5. NewAlatFinderFCC (P5)
 6. deMon2kFinalGeomfinder (P6)
 7. deMon2kINPUTgenerator (P7)
@@ -92,3 +92,18 @@ Compile normally
 ## Inverse (P4)
 
 ### Purpose
+Take the inverse of a matrix
+
+### Required Information
+Run this program with the argument with the output file.
+`Ex: ./inverse.x matrix`
+
+### Additional Information
+It will print the inverse of the matrix on the screen
+
+### Compiling Information
+Compile Normally
+
+***
+
+## NewAlatFinderFCC (P5)
