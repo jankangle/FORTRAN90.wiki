@@ -76,13 +76,12 @@ Compile normally
 This program is used to find a new alat for Quantum Espresso calculations.This only works for units cells that have HEX geometry.
 
 ### Required Information
-Run this program with the argument with the output file.
-`Ex: ./Alatfinder.x opt.out`
+* Run this program with the argument with the output file. `Ex: ./Alatfinder.x opt.out`
 
 ### Additional Information
-This is used when the calculation is set to `'vc-relax' (variable-cell)`
-This number is used to define `celldm(1) = new_alat` This number is used to define `celldm(3) = c/a`
-This program finds the alat and the new cell parameters in the output file and calculates the new alat
+* This is used when the calculation is set to `'vc-relax' (variable-cell)`
+* This number is used to define `celldm(1) = new_alat`. This number is used to define `celldm(3) = c/a`.
+* This program finds the alat and the new cell parameters in the output file and calculates the new alat
 
 ### Compiling Information
 Compile normally
@@ -95,11 +94,10 @@ Compile normally
 Take the inverse of a matrix
 
 ### Required Information
-Run this program with the argument with the output file.
-`Ex: ./inverse.x matrix`
+* Run this program with the argument with the output file.`Ex: ./inverse.x matrix`
 
 ### Additional Information
-It will print the inverse of the matrix on the screen
+* It will print the inverse of the matrix on the screen
 
 ### Compiling Information
 Compile Normally
@@ -109,9 +107,9 @@ Compile Normally
 ## NewAlatFinderFCC (P5)
 
 ### Purpose
-
+This program is used to find a new alat for Quantum Espresso calculations.This only works for units cells that have FCC geometry.
 ### Required Information
-
+* Run this program with the argument with the output file. 'Ex: ./Alatfinder.x opt.out'
 ### Additional Information
 
 ### Compiling Information
