@@ -6,9 +6,9 @@ This is where you will find the necessary information on the following programs 
 3. [NewAlatFinderHEX (P3)](https://github.com/jankangle/FORTRAN90/wiki/Programs#newalatfinderhex-p3)
 4. [Inverse (P4)](https://github.com/jankangle/FORTRAN90/wiki/Programs#inverse-p4)
 5. [NewAlatFinderFCC (P5)](https://github.com/jankangle/FORTRAN90/wiki/Programs#newalatfinderfcc-p5)
-6. deMon2kFinalGeomfinder (P6)
-7. deMon2kINPUTgenerator (P7)
-8. NWCHEMInputgenerator (P8)
+6. [deMon2kFinalGeomfinder (P6)](https://github.com/jankangle/FORTRAN90/wiki/Programs#demon2kfinalgeomfinder-p6)
+7. [deMon2kINPUTgenerator (P7)](https://github.com/jankangle/FORTRAN90/wiki/Programs#demon2kinputgenerator-p7)
+8. [NWCHEMInputgenerator (P8)](https://github.com/jankangle/FORTRAN90/wiki/Programs#nwcheminputgenerator-p8)
 
 
 
