@@ -13,7 +13,7 @@ This is where you will find the necessary information on the following programs 
 
 
 ***
-## Gauss-Siedel (P1)
+## [Gauss-Siedel (P1)](https://github.com/jankangle/FORTRAN90/blob/master/Programs/Gauss-Seidel.f90)
 ### Purpose
 Iteratively solve a linear system of equations using the Gauss-Siedel method.
 ### Required Information
@@ -36,7 +36,7 @@ Iteratively solve a linear system of equations using the Gauss-Siedel method.
 `gfortran -O3 nrtype.f90 nrutil.f90 nr.f90 best.f90 -o solver.o`
 
 ***
-## CHANGERS (P2)
+## [CHANGERS (P2)](https://github.com/jankangle/FORTRAN90/blob/master/Programs/CHANGERS.f90)
 
 ### Purpose
 The program can change the basis set format between any of the following programs: demon2k, Gaussian, GAMESS(US), NWChem.
@@ -70,7 +70,7 @@ Currently the atom supported are: Hydrogen (H), Carbon (C), Oxygen (O), Cerium (
 Compile normally
 
 ***
-## NewAlatFinderHEX (P3)
+## [NewAlatFinderHEX (P3)](https://github.com/jankangle/FORTRAN90/blob/master/Programs/NewAlatFinderHEX.f90)
 
 ### Purpose
 This program is used to find a new alat for Quantum Espresso calculations.This only works for units cells that have HEX geometry.
@@ -88,7 +88,7 @@ Compile normally
 
 ***
 
-## Inverse (P4)
+## [Inverse (P4)](https://github.com/jankangle/FORTRAN90/blob/master/Programs/Inverse.f90)
 
 ### Purpose
 Take the inverse of a matrix
@@ -104,7 +104,7 @@ Compile Normally
 
 ***
 
-## NewAlatFinderFCC (P5)
+## [NewAlatFinderFCC (P5)](https://github.com/jankangle/FORTRAN90/blob/master/Programs/NewAlatFinderFCC.f90)
 
 ### Purpose
 This program is used to find a new alat for Quantum Espresso calculations.This only works for units cells that have FCC geometry.
@@ -120,7 +120,7 @@ Compile Normally
 
 ***
 
-## deMon2kFinalGeomfinder (P6)
+## [deMon2kFinalGeomfinder (P6)](https://github.com/jankangle/FORTRAN90/blob/master/Programs/deMon2kFinalGeomfinder.f90)
 
 ### Purpose
 This program searches the demon2k output file. It will check if the geometry has converged, and if it has, take the coordinates and writes it in an output file readable by molecule visualization tools.
@@ -136,7 +136,7 @@ This program searches the demon2k output file. It will check if the geometry has
 Compile Normally
 ***
 
-## deMon2kINPUTgenerator (P7)
+## [deMon2kINPUTgenerator (P7)](https://github.com/jankangle/FORTRAN90/blob/master/Programs/deMon2kINPUTgenerator.f90)
 
 ### Purpose
 An easy way to create a simple deMon2k input.
@@ -168,7 +168,7 @@ _**Settings you need to know:**_
 Compile Normally
 ***
 
-## NWCHEMInputgenerator (P8)
+## [NWCHEMInputgenerator (P8)](https://github.com/jankangle/FORTRAN90/blob/master/Programs/NWCHEMInputgenerator.f90)
 
 ### Purpose
 An easy way to create a simple NWChem input.
