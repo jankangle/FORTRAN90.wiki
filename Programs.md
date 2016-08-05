@@ -192,6 +192,7 @@ _**Settings you need to know:**_
 * SCF,DFT,MP2,CISD,CCSD,CCSD(T),MCSCF calculations only
 * Optimization, Energy, Frequency calculations only
 * The program has very little safety nets, so if you make an mistake, it is advised to restart the program and try again. 
+
 ### Compiling Information
 Compile normally
 ***
