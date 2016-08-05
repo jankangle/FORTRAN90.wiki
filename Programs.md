@@ -123,13 +123,15 @@ Compile Normally
 ## deMon2kFinalGeomfinder (P6)
 
 ### Purpose
+This program searches the demon2k output file. It will check if the geometry has converged, and if it has, take the coordinates and writes it in an output file readable by molecule visualization tools.
 
 ### Required Information
-
+* Run this program with the argument with the output file. 'Ex: ./demonFinalGeomFind.x opt.out'
 ### Additional Information
-
+* The program will tell you if the geometry has converged or not.
+* Output file readable by Molden, Avogadro, and Jmol
 ### Compiling Information
-
+Compile Normally
 ***
 
 ## deMon2kINPUTgenerator (P7)
