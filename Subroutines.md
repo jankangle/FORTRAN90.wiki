@@ -28,3 +28,17 @@ This is where you will find the necessary information on the following programs 
 ### Additional Information
 
 ***
+## Filesize (S4)
+
+### Purpose
+
+### Additional Information
+
+***
+## CreateIdent (S5)
+
+### Purpose
+
+### Additional Information
+
+***
