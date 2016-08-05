@@ -35,7 +35,7 @@ Iteratively solve a linear system of equations using the Gauss-Siedel method.
 ### Compiling Information
 `gfortran -O3 nrtype.f90 nrutil.f90 nr.f90 best.f90 -o solver.o`
 
-
+***
 ## CHANGERS (P2)
 
 ### Purpose
