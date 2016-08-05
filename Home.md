@@ -2,7 +2,12 @@ Welcome to the FORTRAN90 wiki!
 
 This is where I will describe what the programs do, special information required and etc.
 
-# Programs
-
-
-# Subroutines
+# [Programs](https://github.com/jankangle/FORTRAN90/wiki/Programs)
+1. [Gauss-Siedel (P1)](https://github.com/jankangle/FORTRAN90/wiki/Programs#gauss-siedel-p1)
+2. [CHANGERS (P2)](https://github.com/jankangle/FORTRAN90/wiki/Programs#changers-p2)
+3. [NewAlatFinderHEX (P3)](https://github.com/jankangle/FORTRAN90/wiki/Programs#newalatfinderhex-p3)
+4. [Inverse (P4)](https://github.com/jankangle/FORTRAN90/wiki/Programs#inverse-p4)
+5. [NewAlatFinderFCC (P5)](https://github.com/jankangle/FORTRAN90/wiki/Programs#newalatfinderfcc-p5)
+6. [deMon2kFinalGeomfinder (P6)](https://github.com/jankangle/FORTRAN90/wiki/Programs#demon2kfinalgeomfinder-p6)
+7. [deMon2kINPUTgenerator (P7)](https://github.com/jankangle/FORTRAN90/wiki/Programs#demon2kinputgenerator-p7)
+8. [NWCHEMInputgenerator (P8)](https://github.com/jankangle/FORTRAN90/wiki/Programs#nwcheminputgenerator-p8)
