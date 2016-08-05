@@ -143,7 +143,7 @@ An easy way to create a simple deMon2k input.
 
 ### Required Information
 * Run this program with the argument with the output file. `Ex: ./demoninputgen.x opt.inp`
-
+* A file with the geometry is required, in the format that is readable by Molden,Avogadro, and Jmol.
 _**Settings you need to know:**_
 * `AUXIS` or `BASIS`
 * [Exchange-Correlation Functional](http://www.demon-software.com/public_html/support/htmlug/ug-node41.html)
@@ -159,9 +159,11 @@ _**Settings you need to know:**_
 * [Geometry](http://www.demon-software.com/public_html/support/htmlug/ug-node35.html)
 
 ### Additional Information
+* The output from the 'demon2k final geometry finder program' can be used as the input for geometry in this program
+* The program has very little safety nets, so if you make an mistake, it is advised to restart the program and try again. 
 
 ### Compiling Information
-
+Compile Normally
 ***
 
 ## NWCHEMInputgenerator (P8)
