@@ -144,7 +144,9 @@ An easy way to create a simple deMon2k input.
 ### Required Information
 * Run this program with the argument with the output file. `Ex: ./demoninputgen.x opt.inp`
 * A file with the geometry is required, in the format that is readable by Molden,Avogadro, and Jmol.
+
 _**Settings you need to know:**_
+* Title
 * `AUXIS` or `BASIS`
 * [Exchange-Correlation Functional](http://www.demon-software.com/public_html/support/htmlug/ug-node41.html)
 * [Basis Set](http://www.demon-software.com/public_html/support/htmlug/ug-node45.html)
@@ -169,11 +171,27 @@ Compile Normally
 ## NWCHEMInputgenerator (P8)
 
 ### Purpose
+An easy way to create a simple NWChem input.
 
 ### Required Information
+* Run this program with the argument with the output file. `Ex: ./nwcinputgen.x opt.inp`
+* A file with the geometry is required, in the format that is readable by Molden,Avogadro, and Jmol.
+
+_**Settings you need to know:**_
+* Title
+* Total Memory (In MB)
+* Geometry
+* Basis Set (Option of either having 1 basis set for all, or individual basis set for each atom)
+* ECP (Option of either having 1 ECP for all, or individual ECP for each atom)
+* [Driver](http://www.nwchem-sw.org/index.php/DRIVER)
+* [Hessian](http://www.nwchem-sw.org/index.php/Release66:Hessians_%26_Vibrational_Frequencies)
+* Calculation Method ([SCF](http://www.nwchem-sw.org/index.php/Release66:Hartree-Fock_Theory_for_Molecules),[DFT](http://www.nwchem-sw.org/index.php/Release66:Density_Functional_Theory_for_Molecules),[MP2](http://www.nwchem-sw.org/index.php/Release66:MP2),[CISD](http://www.nwchem-sw.org/index.php/Release66:TCE),[CCSD](http://www.nwchem-sw.org/index.php/Release66:TCE),[CCSD(T)](http://www.nwchem-sw.org/index.php/Release66:TCE),[MCSCF](http://www.nwchem-sw.org/index.php/Release66:Multiconfiguration_SCF))
 
 ### Additional Information
-
+* Currently, only 0 charge systems
+* SCF,DFT,MP2,CISD,CCSD,CCSD(T),MCSCF calculations only
+* Optimization, Energy, Frequency calculations only
+* The program has very little safety nets, so if you make an mistake, it is advised to restart the program and try again. 
 ### Compiling Information
-
+Compile normally
 ***
