@@ -158,10 +158,16 @@ _**Settings you need to know:**_
 * [DIIS](http://www.demon-software.com/public_html/support/htmlug/ug-node65.html)
 * [Optimization](http://www.demon-software.com/public_html/support/htmlug/ug-node67.html)
 * [Geometry](http://www.demon-software.com/public_html/support/htmlug/ug-node35.html)
+* [Multiplicity](http://www.demon-software.com/public_html/support/htmlug/ug-node51.html)
+* [Charge](http://www.demon-software.com/public_html/support/htmlug/ug-node52.html)
+* [Frequency](http://www.demon-software.com/public_html/support/htmlug/ug-node82.html)
+* [Thermo](http://www.demon-software.com/public_html/support/htmlug/ug-node83.html)
 
 ### Additional Information
 * The output from the 'demon2k final geometry finder program' can be used as the input for geometry in this program
 * The program has very little safety nets, so if you make an mistake, it is advised to restart the program and try again. 
+* Can do charged systems
+* Single point energy, optimization, frequency analysis, thermo calculations
 
 ### Compiling Information
 Compile Normally
