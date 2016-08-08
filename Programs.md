@@ -143,6 +143,7 @@ An easy way to create a simple deMon2k input.
 ### Required Information
 * Run this program with the argument with the output file. `Ex: ./demoninputgen.x opt.inp`
 * A file with the geometry is required, in the format that is readable by Molden,Avogadro, and Jmol.
+* Input geometry must be in xyz, not z-matrix
 
 _**Settings you need to know:**_
 * Title
